@@ -1,0 +1,24 @@
+============================================================
+  MONTHLY FINANCIAL REPORT - 2025-01
+  Generated: 2026-12-15
+============================================================
+
+  Transactions : 17
+  Income       :    60,000.00
+  Expenses     :    34,718.00
+  Balance      :    25,282.00
+  Savings rate : 42.1%
+
+SPENDING BY CATEGORY
+     category  amount  share_pct
+         Rent 15000.0       43.2
+Entertainment  5088.0       14.7
+     Shopping  4649.0       13.4
+         Food  2505.0        7.2
+    Education  2500.0        7.2
+    Utilities  2263.0        6.5
+       Health  1941.0        5.6
+        Other   772.0        2.2
+
+BUDGET
+  WARNING: budget exceeded by 4,718.00 (115.7% of 30,000.00 used).

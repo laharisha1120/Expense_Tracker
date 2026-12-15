@@ -1,0 +1,88 @@
+date,type,category,amount,description
+2025-01-01,income,Salary,60000,Monthly salary
+2025-01-02,expense,Rent,15000,House rent
+2025-01-03,expense,Shopping,3906,Clothes / accessories
+2025-01-04,expense,Health,1419,Pharmacy / clinic
+2025-01-05,expense,Shopping,743,Clothes / accessories
+2025-01-05,expense,Utilities,2263,Electricity and internet
+2025-01-07,expense,Education,2500,Online course subscription
+2025-01-08,expense,Food,1248,Restaurant
+2025-01-08,expense,Other,196,Miscellaneous
+2025-01-09,expense,Food,397,Groceries / eating out
+2025-01-12,expense,Entertainment,540,Movies / games
+2025-01-17,expense,Entertainment,1589,Movies / games
+2025-01-19,expense,Entertainment,1452,Movies / games
+2025-01-20,expense,Food,860,Groceries / eating out
+2025-01-22,expense,Health,522,Pharmacy / clinic
+2025-01-23,expense,Entertainment,1507,Movies / games
+2025-01-27,expense,Other,576,Miscellaneous
+2025-02-01,income,Salary,60000,Monthly salary
+2025-02-02,expense,Rent,15000,House rent
+2025-02-03,expense,Entertainment,1606,Movies / games
+2025-02-05,expense,Entertainment,284,Movies / games
+2025-02-05,expense,Other,824,Miscellaneous
+2025-02-05,expense,Utilities,1830,Electricity and internet
+2025-02-06,expense,Entertainment,845,Movies / games
+2025-02-07,expense,Education,2500,Online course subscription
+2025-02-09,expense,Other,631,Miscellaneous
+2025-02-12,expense,Shopping,621,Clothes / accessories
+2025-02-13,expense,Transport,295,Metro / cab
+2025-02-16,expense,Transport,624,Metro / cab
+2025-02-17,expense,Food,820,Groceries / eating out
+2025-02-17,expense,Transport,665,Metro / cab
+2025-02-18,income,Freelance,12000,Website project
+2025-02-21,expense,Food,260,Groceries / eating out
+2025-02-23,expense,Food,802,Restaurant
+2025-03-01,income,Salary,60000,Monthly salary
+2025-03-02,expense,Rent,15000,House rent
+2025-03-03,expense,Transport,479,Metro / cab
+2025-03-05,expense,Transport,378,Metro / cab
+2025-03-05,expense,Utilities,2501,Electricity and internet
+2025-03-06,expense,Other,237,Miscellaneous
+2025-03-07,expense,Education,2500,Online course subscription
+2025-03-09,expense,Food,307,Restaurant
+2025-03-15,expense,Entertainment,1701,Movies / games
+2025-03-16,expense,Entertainment,399,Movies / games
+2025-03-23,expense,Shopping,1313,Clothes / accessories
+2025-03-24,expense,Other,376,Miscellaneous
+2025-03-25,expense,Food,406,Restaurant
+2025-05-01,income,Salary,60000,Monthly salary
+2025-05-02,expense,Rent,15000,House rent
+2025-05-03,expense,Food,752,Restaurant
+2025-05-03,expense,Transport,275,Metro / cab
+2025-05-04,expense,Food,299,Groceries / eating out
+2025-05-05,expense,Utilities,1861,Electricity and internet
+2025-05-07,expense,Education,2500,Online course subscription
+2025-05-15,expense,Food,580,Groceries / eating out
+2025-05-15,expense,Food,1381,Restaurant
+2025-05-17,expense,Food,728,Restaurant
+2025-05-18,expense,Other,281,Miscellaneous
+2025-05-18,income,Freelance,6000,Website project
+2025-05-19,expense,Entertainment,640,Movies / games
+2025-05-20,expense,Health,585,Pharmacy / clinic
+2025-05-23,expense,Entertainment,1035,Movies / games
+2025-05-27,expense,Health,468,Pharmacy / clinic
+2025-05-28,expense,Other,706,Miscellaneous
+2025-06-01,income,Salary,60000,Monthly salary
+2025-06-02,expense,Rent,15000,House rent
+2025-06-05,expense,Food,242,Groceries / eating out
+2025-06-05,expense,Utilities,2591,Electricity and internet
+2025-06-07,expense,Education,2500,Online course subscription
+2025-06-07,expense,Health,836,Pharmacy / clinic
+2025-06-09,expense,Health,524,Pharmacy / clinic
+2025-06-12,expense,Transport,455,Metro / cab
+2025-06-15,expense,Other,287,Miscellaneous
+2025-06-18,income,Freelance,6000,Website project
+2025-06-21,expense,Food,697,Restaurant
+2025-06-21,expense,Food,1190,Restaurant
+2025-06-21,expense,Other,238,Miscellaneous
+2025-06-22,expense,Food,527,Groceries / eating out
+2025-06-22,expense,Food,710,Restaurant
+2025-06-22,expense,Transport,524,Metro / cab
+2025-06-23,expense,Health,1334,Pharmacy / clinic
+2025-06-24,expense,Food,995,Restaurant
+2025-03-10,expense,Food,0,Zero amount
+2025-03-11,expense,Transport,-250,Negative amount
+2025-13-40,expense,Food,300,Invalid date
+2025-03-12,expense,Crypto,500,Unknown category
+2025-03-13,gift,Food,500,Unknown type

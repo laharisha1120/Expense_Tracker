@@ -1,0 +1,6 @@
+2026-12-15 20:37:01,049 | ERROR   | sample_transactions.csv line 84 rejected: amount must be greater than zero, got 0 | {'date': '2025-03-10', 'type': 'expense', 'category': 'Food', 'amount': '0', 'description': 'Zero amount'}
+2026-12-15 20:37:01,049 | ERROR   | sample_transactions.csv line 85 rejected: amount must be greater than zero, got -250 | {'date': '2025-03-11', 'type': 'expense', 'category': 'Transport', 'amount': '-250', 'description': 'Negative amount'}
+2026-12-15 20:37:01,049 | ERROR   | sample_transactions.csv line 86 rejected: invalid date '2025-13-40' (use YYYY-MM-DD) | {'date': '2025-13-40', 'type': 'expense', 'category': 'Food', 'amount': '300', 'description': 'Invalid date'}
+2026-12-15 20:37:01,049 | ERROR   | sample_transactions.csv line 87 rejected: unknown expense category 'Crypto'. Allowed: Food, Rent, Transport, Utilities, Entertainment, Shopping, Health, Education, Other | {'date': '2025-03-12', 'type': 'expense', 'category': 'Crypto', 'amount': '500', 'description': 'Unknown category'}
+2026-12-15 20:37:01,049 | ERROR   | sample_transactions.csv line 88 rejected: type must be 'income' or 'expense', got 'gift' | {'date': '2025-03-13', 'type': 'gift', 'category': 'Food', 'amount': '500', 'description': 'Unknown type'}
+2026-12-15 20:37:01,049 | INFO    | import sample_transactions.csv: 82 added, 0 duplicates, 5 rejected
