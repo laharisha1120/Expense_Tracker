@@ -1,86 +1,215 @@
 # Smart Expense Tracker and Monthly Report
 
-HCL Placement Training – Capstone Project 4 (Python, OOP, SQLite, CSV, datetime, Pandas, Matplotlib).
+# Surya Laharisha - 23211A05V1
 
-A menu-driven personal finance tracker: record income and expenses, store them in SQLite,
-import/export CSV, and get a monthly summary with category-wise spending, charts and budget warnings.
+## Project Overview
 
-## Features
-- `Transaction` dataclass: date, type, category, amount, description
-- **Add / view / edit / delete** transactions from a menu
-- Validation: real calendar date (`YYYY-MM-DD`), type (`income`/`expense`), amount **> 0**,
-  category must exist **and** match the type (e.g. `Salary` is not an expense category)
-- **SQLite** persistence (`transactions` and `settings` tables, with CHECK constraints as a second safety net)
-- **CSV import** (invalid rows rejected and logged, valid ones kept, exact duplicates skipped) and **CSV export** (all or one month)
-- Pandas monthly **income, expenses, balance, savings rate** and **category-wise spending** with % share
-- Matplotlib **category pie chart** and **monthly income-vs-spending chart** (with the budget line)
-- Optional enhancement done: **monthly budget limit** – a warning appears when an expense takes the month to 80%+ of the budget,
-  and in every report (`ok` / `warning` / `exceeded`)
-- Error handling: bad input never crashes the menu; problems are logged to `output/tracker.log`
+The **Smart Expense Tracker and Monthly Report** is a Python-based application designed to help students and young professionals manage their personal finances by recording income and expenses, organizing transactions into categories and generating monthly financial summaries.
 
-Categories – income: Salary, Freelance, Other Income · expense: Food, Rent, Transport, Utilities, Entertainment, Shopping, Health, Education, Other.
+The application allows users to add, view, edit and delete transactions. It stores transaction records in an SQLite database and supports CSV import and export for convenient data management.
 
-## Setup (VS Code)
-1. Open this folder in VS Code (`File > Open Folder`) and install the Python extension if prompted.
-2. In a terminal:
-   ```
-   python -m venv .venv
-   .venv\Scripts\activate        (Windows)      source .venv/bin/activate   (macOS/Linux)
-   pip install -r requirements.txt
-   ```
-3. `Ctrl+Shift+P` > *Python: Select Interpreter* > `.venv`.
+Using Pandas and Matplotlib, the application analyzes monthly income, expenses, remaining balance and category-wise spending. It also generates visual reports to help users understand their spending patterns.
 
-## Run
-| Task | Command |
+The project demonstrates practical applications of Python programming, Object-Oriented Programming, CSV handling, SQLite database management, data analysis and visualization.
+
+## Project Objectives
+
+- Develop a menu-driven personal expense tracking application.
+- Record income and expense transactions.
+- Organize transactions into different categories.
+- Provide options to add, view, edit and delete transactions.
+- Validate transaction dates, types and amounts.
+- Store transaction records persistently using SQLite.
+- Support CSV import and export.
+- Calculate monthly income and expenses.
+- Calculate the remaining balance.
+- Generate category-wise spending summaries.
+- Visualize spending categories and monthly spending trends.
+- Handle invalid input and application errors.
+
+## Technologies Used
+
+| Technology | Purpose |
 |---|---|
-| Interactive menu (demo data) | `python main.py` (or F5 > *Expense Tracker: interactive menu*) |
-| Monthly report + charts, no menu | `python main.py --report --month 2025-03` |
-| Set a budget, then report | `python main.py --report --budget 30000` |
-| Use your own empty database | `python main.py --db my_expenses.db` |
-| Unit tests | `python -m unittest discover -s tests -v` (or the VS Code Testing panel) |
-| Regenerate sample CSV | `python scripts/generate_sample_data.py` |
+| Python 3 | Core programming language |
+| Functions | Application logic and reusable operations |
+| Object-Oriented Programming | Transaction management |
+| Lists and Dictionaries | Transaction data handling |
+| CSV | Transaction import and export |
+| SQLite | Persistent transaction storage |
+| Datetime | Date validation and monthly filtering |
+| Pandas | Financial data analysis and summaries |
+| Matplotlib | Financial data visualization |
+| Unittest | Automated testing |
+| Exception Handling | Error management |
 
-The first run with the default database imports `data/sample_transactions.csv` and sets a demo budget of 30,000.
-Use `--db your_file.db` for real data so demo records don't mix with yours.
+## Project Features
 
-Menu: 1 add · 2 view · 3 edit · 4 delete · 5 monthly summary · 6 budget · 7 import CSV · 8 export CSV · 9 charts · 0 exit.
+### Transaction Management
+- Add new income and expense transactions.
+- View existing transaction records.
+- Edit transaction details.
+- Delete existing transactions.
+- Maintain transaction information such as date, type, category, amount and description.
 
-## Layout
+### Input Validation
+- Validate transaction dates.
+- Validate transaction types.
+- Ensure transaction amounts are positive.
+- Handle invalid and missing inputs.
+- Identify unknown categories.
+- Handle attempts to edit non-existent transactions.
+
+### Database Management
+- Uses SQLite for persistent transaction storage.
+- Saves transaction records in a structured database.
+- Retrieves stored transactions when the application runs.
+- Maintains transaction information between application sessions.
+
+### CSV Import and Export
+- Imports transaction records from CSV files.
+- Exports transaction records to CSV files.
+- Supports external storage and reuse of transaction data.
+- Handles invalid or inconsistent CSV records.
+
+### Monthly Financial Analysis
+- Calculates total monthly income.
+- Calculates total monthly expenses.
+- Determines the remaining monthly balance.
+- Generates category-wise spending summaries.
+- Helps identify major spending categories.
+
+### Data Visualization
+- Creates charts showing category-wise expenses.
+- Displays monthly spending trends.
+- Presents financial information in an understandable visual format.
+
+### Error Handling
+- Handles invalid dates.
+- Prevents zero or negative transaction amounts.
+- Handles empty transaction records.
+- Handles unknown categories.
+- Handles editing or deleting non-existent transactions.
+- Uses exception handling to prevent unexpected application failures.
+
+### Unit Testing
+- Tests transaction calculation functions.
+- Tests input validation.
+- Tests transaction management operations.
+- Tests invalid and unexpected input scenarios.
+
+## Project Structure
+
+```text
+expense_tracker/
+│
+├── data/
+│   └── Transaction data and database files
+│
+├── output/
+│   └── Generated reports and charts
+│
+├── scripts/
+│   └── Supporting Python scripts
+│
+├── src/
+│   └── Application source modules
+│
+├── tests/
+│   └── Unit test files
+│
+├── .gitignore
+├── main.py
+├── README.md
+└── requirements.txt
 ```
-main.py                 entry point (menu + --report)
-src/expense/            models, validation, database, csv_io, analysis, report, charts, logger
-data/                   sample_transactions.csv (87 rows incl. 5 deliberately invalid)
-tests/                  32 unittest cases
-scripts/generate_sample_data.py
-output/                 expenses.db, report_*.txt, category_*.png, monthly_trend.png, tracker.log
+
+## Installation and Setup
+
+### Prerequisites
+
+- Python 3.10 or above
+- Visual Studio Code
+- Git (for version control)
+
+### Step 1: Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-## Assignment test cases covered
-| Case | Handled in | Result |
-|---|---|---|
-| Zero or negative amount | `validation.parse_amount` | "amount must be greater than zero" (sample CSV lines 84–85) |
-| Invalid date | `validation.parse_date` | rejected, e.g. `2025-13-40`, `2025-02-30` |
-| Unknown category | `validation.parse_category` | lists the allowed categories |
-| Empty month | `analysis.monthly_summary` / `report` | April 2025: "No transactions recorded", zeros in the trend chart |
-| Editing a non-existent transaction | `TrackerDB.update` | `NotFoundError` → "no transaction with id 999" |
-| Extra | unknown type, category/type mismatch, bad CSV columns, missing file, failed edit leaves row unchanged, deleting a missing id | tested in `tests/` |
+### Step 2: Navigate to the Project Directory
 
-## Sample results (demo data)
-- March 2025: income 60,000 · expenses 25,597 · balance 34,403 · savings rate 57.3%; Rent is 58.6% of spending; 85.3% of budget used (warning)
-- January 2025: expenses 34,718 – **budget exceeded** by 4,718
-- 82 valid transactions imported, 5 invalid rows rejected
+```bash
+cd expense_tracker
+```
 
-## Submission checklist
-- [x] Python code and database – `src/expense/`, `main.py`, `output/expenses.db`
-- [x] Sample transaction CSV – `data/sample_transactions.csv`
-- [x] Monthly report and charts – `output/report_*.txt`, `output/*.png`
-- [x] Test cases and user instructions – `tests/`, this README
-- [ ] Screenshots – capture the menu, add-transaction and report screens when you run it in VS Code
+### Step 3: Create a Virtual Environment
 
-## Viva notes
-- Amount is always stored as a positive number; the `type` field decides whether it adds to income or expenses.
-- `update()` validates the *merged* record before writing, so a bad edit leaves the original untouched.
-- CSV import re-validates every row with the same function as the menu, so both paths share one set of rules.
-- Re-importing a file skips exact duplicates (same date, type, category, amount, description). Two genuinely identical
-  purchases in the same CSV would therefore count once on import – add the second one through the menu.
-- Monthly trend re-indexes to every month in range so gaps show as 0 instead of disappearing.
+```bash
+python -m venv venv
+```
+
+### Step 4: Activate the Virtual Environment
+
+For Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### Step 5: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## How to Run the Project
+
+Open the terminal in the project root directory and execute:
+
+```bash
+python main.py
+```
+
+The application displays its menu-driven interface, allowing users to manage transactions, view financial records and generate monthly reports.
+
+## Input and Output
+
+### Input Information
+
+The application works with transaction information such as:
+
+| Field | Description |
+|---|---|
+| Date | Date of the transaction |
+| Type | Income or Expense |
+| Category | Transaction category |
+| Amount | Transaction amount |
+| Description | Additional transaction details |
+
+Transactions can be entered through the application or imported using CSV files.
+
+## Test Cases
+
+The following scenarios are important for verifying the application:
+
+| Test Case | Expected Behaviour |
+|---|---|
+| Zero transaction amount | Reject invalid amount |
+| Negative transaction amount | Reject invalid amount |
+| Invalid transaction date | Display validation error |
+| Unknown category | Handle invalid category |
+| Empty month | Display an appropriate empty summary |
+| Editing a non-existent transaction | Handle the missing record |
+
+Automated unit tests are used to verify the application's calculation and validation functionality.
+
+## Conclusion
+
+The **Smart Expense Tracker and Monthly Report** provides a simple and structured approach to personal financial management.
+
+By combining Python, Object-Oriented Programming, CSV, SQLite, Pandas and Matplotlib, the application makes it easier to record transactions, analyze monthly spending and understand personal financial patterns.
+
+This project demonstrates practical skills in Python development, database management, data processing, financial analysis, visualization, input validation and software testing.
+
